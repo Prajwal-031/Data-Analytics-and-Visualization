@@ -32,11 +32,21 @@ I am updating this repository progressively as I learn and implement new concept
 
    ```bash
    git clone [https://github.com/Prajwal-031/Data-Analytics-and-Visualization.git](https://github.com/Prajwal-031/Data-Analytics-and-Visualization.git)
-   
+
    pip install requrirements.txt
    python descriptive_statistics.py
    ```bash
 
+### 03. [Pandas Data Manipulation](./Pandas_data_manipulation_script.py)
+* **Summary:** Core Pandas operations including missing data handling, filtering, sorting, and combining DataFrames.
+
+#### ⚙️ Setup and Execution
+1.  **Dependencies:** Requires `pandas`.
+2.  **Data Files:** This script requires two Excel files: `data_missing_with_name_missing.xlsx` and `data_transform_new.xlsx`.
+3.  **Execution:** Ensure the two `.xlsx` files are in the same directory as the Python script, then run:
+    ```bash
+    python Pandas_data_manipulation_script.py
+    ```
 
 ---
 
