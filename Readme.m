@@ -23,13 +23,23 @@ I am updating this repository progressively as I learn and implement new concept
    pip install pandas numpy matplotlib seaborn scikit-learn
 
    python data_cleaning_pipeline_using_iris_dataset.py
-    ```
+    ```bash
 
 
-### 02. Coming Soon...
-* *Placeholder for the next program*
+### 02. [Descriptive Stats & CI](./descriptive_statistics.py)
+* **Description:** Calculates Mean, Mode, SEM, and 95% Confidence Intervals using Scipy.
+* **Key Concepts:** `Descriptive Stats`, `Confidence Intervals`, `Scipy`
+
+   ```bash
+   git clone [https://github.com/Prajwal-031/Data-Analytics-and-Visualization.git](https://github.com/Prajwal-031/Data-Analytics-and-Visualization.git)
+   
+   pip install requrirements.txt
+   python descriptive_statistics.py
+   ```bash
+
 
 ---
+
 
 ## 🚀 How to Run
 
